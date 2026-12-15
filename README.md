@@ -50,3 +50,6 @@ Upload `index.html` ke repo, lalu Settings → Pages → branch `main`, folder `
   Untuk pemakaian resmi, hubungkan ke login SIMITNU asli (misalnya Firebase Auth dengan akun per mahasiswa).
 - Kuota gratis Spark (1 GB data, 100 koneksi bersamaan) cukup untuk kelas biasa, tetapi 100 koneksi
   bersamaan bisa terlampaui bila banyak kelas berjalan serentak. Naikkan ke paket Blaze bila perlu.
+
+
+simitnu.mobile.github.io
